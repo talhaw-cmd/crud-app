@@ -1,0 +1,9 @@
+
+body {
+    margin: 0;
+    background: #f8fafc;
+}
+
+button, input {
+    font-family: inherit;
+}
